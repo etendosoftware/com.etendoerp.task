@@ -44,6 +44,9 @@ repositories {
     maven {
         url "https://repo.futit.cloud/repository/maven-snapshots"
     }
+    maven {
+        url "https://repo.futit.cloud/repository/maven-snapshots"
+    }
 }
 
 sourceSets {
